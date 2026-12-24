@@ -1,1 +1,1 @@
-Setup guide.
+Setup guide, revision 10b5.
